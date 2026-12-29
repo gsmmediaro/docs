@@ -1,39 +1,5 @@
-# Kolaria Documentation
+# Kolaria documentation
 
-Documentation for Kolaria and its API!
+This branch replaces the previously served documentation with a temporary support page while we review its origin, accuracy and applicable licenses. It preserves repository history and the Mintlify template license; the template license does not establish licensing of historical third-party documentation.
 
-
-## Development
-
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint):
-
-```bash
-npm i -g mint
-```
-
-Start the development server:
-
-```bash
-mint dev
-```
-
-Alternatively, if you do not want to install the CLI globally, you can run a one-time script:
-
-```bash
-npx mint dev
-```
-
-## OpenAPI auto-generated API pages
-
-`docs.json` is configured to auto-populate API pages from
-`https://api.kolaria.com/openapi.json`.
-
-Validate the live OpenAPI spec before pushing docs changes:
-
-```bash
-bun run openapi:check
-```
-
----
-
-Built with ❤️ using [Mintlify](https://mintlify.com)
+Contact: gsmmedia.ro@gmail.com
